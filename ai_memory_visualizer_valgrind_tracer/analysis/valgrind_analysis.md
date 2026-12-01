@@ -12,9 +12,19 @@ Misuse:
 3. Stale pointers left behind. Neither a nor b was set to NULL, so nothing would have failed loudly if one were used.  
 
 2. crash_example
-1 error, no leaks 
-
-Invaid write at line 32 
-NULL pointer dereference
+1. Invalid write of size 4
+Valgrind classification: Illegal/invalid memory write 
 
 Misuse: dereference of an unchecked NULL return value. 
+attempted to write a 4-byte value at line 32 through a NULL pointer - failing to check that a valid object actually existed/was allocated before writing to it. 
+
+2. Process terminating wtih default action of signal 11
+
+Valgrind classification: Fatal Signal/Unmapped Memory access Violation 
+Specific memory misuse: Write to an unmapped virtual memory page (0x0)
+3. 1024 bytes in 1 block still reachable in loss record 1 of 1
+
+Valgrind classification: Still-Reachable Heap allocation (
+Specific Memory Misuse: Non-bug/Abnormal-termination retention of a library-owned buffer
+
+

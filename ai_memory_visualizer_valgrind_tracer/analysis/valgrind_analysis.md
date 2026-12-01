@@ -28,3 +28,18 @@ Valgrind classification: Still-Reachable Heap allocation (
 Specific Memory Misuse: Non-bug/Abnormal-termination retention of a library-owned buffer
 
 
+3. heap_example 
+
+1. 6 bytes in 1 block definitely lost 
+
+Valgridn classification: Definite memory leak
+
+Memory Object involved: 
+- A 6 byte heap-allocated buffer allocated via malloc in person _new (c:21) called from main (c:51)
+
+Specific memory misuse/Lifetime violation
+Memory leak due to lost ownership (missing free)
+
+All other leak categories clean 
+
+

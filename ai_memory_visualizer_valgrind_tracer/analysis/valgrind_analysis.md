@@ -42,4 +42,6 @@ Memory leak due to lost ownership (missing free)
 
 All other leak categories clean 
 
+4. stack_example
+No memcheck errors and no memory leaks 
 

@@ -6,16 +6,16 @@
  *
  * Return: void
  */
-void free_list(list_t *head);
+void free_list(list_t *head)
 {
-	list_t current = *head;
-	list_t *next_node;
+	
+	list_t *temp;
 
-	while (current != NULL)
+	while (head != NULL)
 	{
-		next_node = current->next;
-		free(current);
-		current = next_node;
+		temp = head->next;
+		free(head->str);
+		free(head);
+		head = temp;
 	}
-	*head = NULL;
 }

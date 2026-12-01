@@ -91,17 +91,21 @@ Same address does not mean same object. Both marker and local_int print indentic
 - marker's two prints are the same object, one fram alive the whole time. 
 - local_int's two prints are different objects: two separate calls rusing teh same slot at different times. They never coexist, so they can't alias. 
 
-heap_example
+*heap_example
 
 Pointer		Value		Refers to 	Aliased by
-_______________________________________________________________
-
+--------------------------------------------------------------
 alice 		06b0		Person A	p in person_new,						until it returns						p in person_free						_partial, during						that call
-----------------------------------------------------------------alice->name	06d0 		"Alice"		nothing, so it
+---------------------------------------------------------------
+alice->name	06d0 		"Alice"		nothing, so it
 (a field inside			copy		is the only poi	the heap block)					nter
-----------------------------------------------------------------bob		06f0		Person B	p in the person_						new, during the							call
-----------------------------------------------------------------bob->name	0710		"Bob"		nothing	
-				copy				----------------------------------------------------------------name		static		the literal	nothing		paramter	address		"Alice"
+----------------------------------------------------------------
+bob		06f0		Person B	p in the person_						new, during the							call
+---------------------------------------------------------------
+bob->name	0710		"Bob"		nothing	
+				copy				
+----------------------------------------------------------------
+name		static		the literal	nothing		paramter	address		"Alice"
 ----------------------------------------------------------------
 
 - Ownership transfer: person_new's p is copied out to alice, then p dies. After that, alice tis the sole owner of block A. 

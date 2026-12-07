@@ -1,7 +1,7 @@
 #include "lists.h"
 #include <stddef.h>
 /**
- * dlist_len - Calculates the legnth of a list
+ * dlistint_len - Calculates the legnth of a list
  * @h: Pointer to the head of the list
  *
  * Return: The number of elements in the list

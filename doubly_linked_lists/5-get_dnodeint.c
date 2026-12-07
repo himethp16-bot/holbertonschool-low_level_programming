@@ -9,9 +9,6 @@
  */
 dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index)
 {
-	if (index < 0)
-		return (NULL);
-
 	dlistint_t *current = head;
 	unsigned int count = 0;
 
@@ -20,7 +17,6 @@ dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index)
 		if (count == index)
 		{
 			return current;
-		}
 		count++;
 		current = current->next;
 	}

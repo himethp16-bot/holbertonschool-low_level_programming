@@ -1,6 +1,7 @@
 #include "lists.h"
+#include <stddef.h>
 /**
- * dlist_len - Calculates the legnth of a list 
+ * dlist_len - Calculates the legnth of a list
  * @h: Pointer to the head of the list
  *
  * Return: The number of elements in the list
@@ -10,7 +11,7 @@ size_t dlistint_len(const dlistint_t *h)
 	size_t count = 0;
 
 	while (h != null)
-	{ 
+	{
 		count++;
 		h = h->next;
 	}

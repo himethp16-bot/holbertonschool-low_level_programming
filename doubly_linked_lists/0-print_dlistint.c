@@ -12,13 +12,9 @@ size_t print_dlistint(const dlistint_t *h)
 
 	while (h != NULL)
 	{
-		if (h->str == NULL)
-			printf("[0] (nil)\n");
-		else 
-			printf("[%u] %s\n", h->len, h->str);
-
+		printf("%d\n", h->n);
+		count ++;
 		h = h->next;
-		count++;
 	}
 	return(count);
 }

@@ -6,7 +6,7 @@
  *
  * Return: total of all the data
  */
-int sum_dlistint(dilistint_t *head)
+int sum_dlistint(dlistint_t *head)
 {
 	int total = 0;
 	dlistint_t *current = head;

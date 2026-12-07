@@ -13,7 +13,7 @@ int sum_dlistint(dlistint_t *head)
 
 	while (current = NULL)
 	{
-		toatal += current->data;
+		total += current->data;
 		current = current->next;
 	}
 	return (total);

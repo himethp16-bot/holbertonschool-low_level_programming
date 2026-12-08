@@ -8,14 +8,14 @@
  */
 void hash_table_delete(hash_table_t *ht)
 {
-	int i;
+	unsigned long int i;
 
 	if (ht == NULL)
 		return;
 
 	while (i < ht->size)
 	{
-		hash_node_t *curent = ht->array[i];
+		hash_node_t *current = ht->array[i];
 
 		while (current != NULL)
 		{

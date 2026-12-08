@@ -1,4 +1,7 @@
 #include "hash_tables.h"
+#include <stdlib.h>
+#include <stdio.h>
+#include <string.h>
 /**
  * hash_table_get - Retrieves a value associated with a key
  * @ht: the hash table 

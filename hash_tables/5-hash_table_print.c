@@ -14,14 +14,14 @@ void hash_table_print(const hash_table_t *ht)
 	int first = 1;
 
 	if (ht == NULL)
-		return (NULL);
+		return;
 
 	i = 0;
 
 	printf("{");
 	while (i < ht->size)
 	{
-		curreht = ht->array[i];
+		current = ht->array[i];
 		i++;
 
 		while (current != NULL)

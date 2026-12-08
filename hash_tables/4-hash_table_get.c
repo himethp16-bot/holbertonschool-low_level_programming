@@ -4,14 +4,14 @@
 #include <string.h>
 /**
  * hash_table_get - Retrieves a value associated with a key
- * @ht: the hash table 
- * @key: The key to look for 
+ * @ht: the hash table
+ * @key: The key to look for
  *
  * Return: The value associate with the key or NULL
  */
 char *hash_table_get(const hash_table_t *ht, const char *key)
 {
-	unsigned long int index; 
+	unsigned long int index;
 	hash_node_t *node;
 
 	if (ht == NULL || key == NULL || *key == '\0')

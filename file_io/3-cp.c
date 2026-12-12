@@ -1,3 +1,4 @@
+#include _POSIX_C_SOURCE 200809L
 #include "main.h"
 /**
  * close_fd - Closes a file descriptor and handles errors.

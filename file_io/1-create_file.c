@@ -23,15 +23,16 @@ int create_file(const char *filename, char *text_content)
 	if (text_content != NULL)
 	{
 		len = strlen(text_content);
-		while (total_written < len)
+		while (len > 0)
 		{
-			bytes_written = write(fd, text_content + total_written, len - total_written);
+			bytes_written = write(fd, text_content, len);
 			if (bytes_written == -1)
 			{
 				close(fd);
 				return (-1);
 			}
-			total_written += (size_t)bytes_wrtitten;
+			text_content += bytes_written;
+			len -= (size_t)bytes_wrtitten;
 		}
 	}
 	

@@ -3,7 +3,7 @@
 /**
  * create_file - Creates a file and writes a NULL-terminated string to it.
  * @filename: Name of the file to create.
- * @text_contentL string to write to the file
+ * @text_content: string to write to the file
  *
  * Return: 1 on success, -1 on failure.
  */
@@ -35,7 +35,7 @@ int create_file(const char *filename, char *text_content)
 			len -= (size_t)bytes_written;
 		}
 	}
-	
+
 	if (close(fd) == -1)
 		return (-1);
 

@@ -32,7 +32,7 @@ int create_file(const char *filename, char *text_content)
 				return (-1);
 			}
 			text_content += bytes_written;
-			len -= (size_t)bytes_wrtitten;
+			len -= (size_t)bytes_written;
 		}
 	}
 	

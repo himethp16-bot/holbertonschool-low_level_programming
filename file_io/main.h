@@ -1,5 +1,11 @@
 #ifndef MAIN_H
 #define MAIN_H
+
+#include <fcnt1.h>
+#include <stdlib.h>
+#include <sys/types.h>
+#include <unistd.h>
+
 ssize_t read_textfile(const char *filename, size_t letters);
 int _putchar(char c);
 #endif

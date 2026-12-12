@@ -1,7 +1,7 @@
 #include "main.h"
 #include <stdlib.h>
 /**
- * read_textfile = Reads a text file and prints it to the POSIX stdout.
+ * read_textfile - Reads a text file and prints it to the POSIX stdout.
  * @filename: Pointer to the name of the file to read
  * @letters: Number of letters it should read and print.
  *

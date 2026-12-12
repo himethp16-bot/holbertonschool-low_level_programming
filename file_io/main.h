@@ -1,7 +1,6 @@
 #ifndef MAIN_H
 #define MAIN_H
 
-#include <fcnt1.h>
 #include <stdlib.h>
 #include <sys/types.h>
 #include <unistd.h>
